@@ -136,3 +136,12 @@ Fixed: the brick bubble (~35.5-36 s) is no longer cut by the top edge or covered
 - BabelShort (62.9 s, 1886 frames): render `out/babel_HI.mp4`, same flags as 018, mux with audio/babel_HI.m4a (unchanged), volume check
 - contact sheet -> reports/babel_sheet.jpg (check 35-38 s: both bubbles fully visible)
 - REPLACE "Tower of Babel - HINDI.mp4" in FINAL VIDEOS\ (the 018 file has the clipped bubbles). Run once, no loop. Report DONE 019.
+
+## 020 - PAUL PART 4: PHILIPPI (Hindi only, 1 render)
+New sets: the Philippi inner jail (stocks, cell door that swings open, falling chains) and a riverside for Lydia. Earthquake shake ~37-40 s.
+- Paul4Short (65.5 s, 1965 frames): render `out/paul4_HI.mp4`
+- render flags as always: `--gl=angle --codec=h264 --crf=16 --muted --timeout=240000 --scale=1.3333333333333333` (--concurrency=4 is fine)
+- mux with audio/paul4_HI.m4a -> exports/, AAC re-encode, volume check
+- contact sheet -> reports/paul4_sheet.jpg (check: music notes while they sing ~32-36 s, the cell door swings open ~38-39 s, chains drop ~39-40 s, end card "अगली रील: एथेंस")
+- copy to FINAL VIDEOS\ as "Paul 4 - Philippi - HINDI.mp4"
+- Run once, no loop. Report DONE 020.
