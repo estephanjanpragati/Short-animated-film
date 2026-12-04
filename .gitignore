@@ -3,3 +3,4 @@ out/
 exports/
 /*.png
 *.tmp.mp4
+__pycache__/
