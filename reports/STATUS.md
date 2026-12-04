@@ -99,4 +99,7 @@ WORKER READY os=Windows 11 Home 10.0.26300 gpu=NVIDIA GeForce RTX 4060 Laptop GP
   Both: sheet and spot frames only; videos not watched in full, audio not listened to. Drive upload not done.
 - DONE 019 babel re-render (replaces 018): duration=62.87s res=1440x2560, render_min=8.13 (487.9 s). Volume mean -17.0 dB / max -1.1. Sheet: reports/babel_sheet.jpg.
   Fix verified on 10 frames from 35.2 to 38.1 s: brick bubble fully inside the frame; jug and "?" bubbles fully inside; verse tag no longer on the close-ups. Replaced FINAL VIDEOS\Tower of Babel - HINDI.mp4.
+- DONE 020 paul4 (Philippi, HINDI, Paul4Short): duration=65.50s res=1440x2560, 1965 frames, --concurrency=4. Volume mean -17.0 dB / max -1.2. Sheet: reports/paul4_sheet.jpg. Copy: FINAL VIDEOS\Paul 4 - Philippi - HINDI.mp4.
+  Checks all pass: music notes while they sing (~34-36 s; one note passes behind the verse tag at ~34 s, minor); cell door swings open (~38-39.5 s); chains drop (~40.1-40.7 s, slightly later than the ~39-40 s in the job); end card "next reel: Athens", part 4/9.
+  No black frames; word-by-word captions readable. Spot frames only; video not watched in full, audio not listened to. Drive upload not done.
 - Jobs 001-008 are done. FINAL VIDEOS\ holds the current EN + HI versions of all three reels. Waiting for new jobs.
