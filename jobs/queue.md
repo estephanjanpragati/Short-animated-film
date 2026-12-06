@@ -172,3 +172,9 @@ Topic reel, series "कभी सोचा है?" day 3 (John 11). New set: th
 - contact sheet -> reports/lazarus_sheet.jpg (check: yellow "2 दिन" ~5 s and ~25 s, "4 दिन" over the tomb ~30 s, tear on Jesus ~43 s, stone rolls ~49 s, Lazarus in grave clothes walks out of the dark cave ~53-55 s, "देरी ≠ इनकार" ~57-62 s, end card)
 - copy to FINAL VIDEOS\ as "Why Did Jesus Wait - Lazarus - HINDI.mp4"
 - Run once, no loop. Report DONE 023.
+
+## 021b - PAUL PART 5 RE-RENDER (globe fix, Hindi only)
+The globe at ~9.5-11 s was cut off at the right edge; it is now moved fully into frame (src/videos/paul5/cast.ts). Same as 021 otherwise.
+- Paul5Short (70.0 s, 2100 frames): render `out/paul5_HI.mp4`, same flags, mux with audio/paul5_HI.m4a, sheet -> reports/paul5_sheet.jpg (check the whole globe is visible ~10 s)
+- replace FINAL VIDEOS\ "Paul 5 - Athens - HINDI.mp4"
+- Only when the user says go. Run once, no loop. Report DONE 021b.

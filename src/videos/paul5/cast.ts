@@ -328,7 +328,7 @@ export const stage = (id: number, t: number, cam: CamInfo): Stage => {
       actor(10, OPP(0), 0.3, -3.0, { expr: "stern", arms: "point", shut: (f >> 2) % 5 === 0 });
       for (let i = 0; i < (lead ? 3 : 6); i++) actor(11 + i, i % 2 ? folk(i + 4) : OPP(i + 1), [-1.6, 1.9, -2.6, 2.9, -0.6, 1.0][i], [-4.0, -4.2, -4.8, -4.9, -5.2, -5.4][i], { expr: "stern", arms: i % 2 ? "point" : "cross" });
       for (let i = 0; i < 2; i++) { const u = (t * 0.9 + i * 0.5) % 1; fxAt(out, "steam" + Math.round(u * 8), 300, 300, (p) => fxSteam(p, Math.round(u * 8) / 8), point(i ? 1.9 : 0.3, 2.3 + u * 0.4, i ? -4.1 : -2.9), 0.55, 0.55, 0, true); }
-      if (lead && at(2, 12)) { const g = clamp01(since(2, 12) * 5); fxAt(out, "globe", 300, 300, fxGlobe, point(1.3, 2.15, -2.8), 0.85 * g, 0.85 * g, Math.PI * flipAt(f)); }
+      if (lead && at(2, 12)) { const g = clamp01(since(2, 12) * 5); fxAt(out, "globe", 300, 300, fxGlobe, point(0.72, 2.4, -2.9), 0.68 * g, 0.68 * g, Math.PI * flipAt(f)); }
       break;
     }
     case 6: case 7: case 8: { // Berea: they opened the Scriptures every day to check
