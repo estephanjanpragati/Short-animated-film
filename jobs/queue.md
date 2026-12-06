@@ -154,3 +154,12 @@ New sets: the Athens agora (temple, stoa, idols on pedestals, the altar "ΑΓΝ�
 - contact sheet -> reports/paul5_sheet.jpg (check: yellow banner "अनजाने ईश्वर के लिए" over the altar ~2-4 s and ~36-38 s, globe flips ~10 s, Paul speaking on the hill ~31-56 s, end card "अगली रील: इफिसुस")
 - copy to FINAL VIDEOS\ as "Paul 5 - Athens - HINDI.mp4"
 - Run once, no loop. Report DONE 021.
+
+## 022 - CALL OF ABRAM (Hindi only, 1 render)
+Bible-from-the-beginning series, after Babel (Genesis 11:27-12:8). New sets: Ur (ziggurat, idols on plinths), Haran (tents, well), the road (dust track) and Canaan (big oak, stone altar). Babel and the nations court reuse the older sets.
+- AbramShort (73.6 s, 2208 frames): render `out/abram_HI.mp4`
+- render flags as always: `--gl=angle --codec=h264 --crf=16 --muted --timeout=240000 --scale=1.3333333333333333` (--concurrency=4 is fine)
+- mux with audio/abram_HI.m4a -> exports/, AAC re-encode, volume check
+- contact sheet -> reports/abram_sheet.jpg (check: caravan with camels and sheep ~1-4 s, three idols in Ur ~9-11 s, light beam on Abram in Haran ~24-35 s, yellow "75 साल!" ~52 s, altar fire in Canaan ~59-66 s, end card "अगली रील: अब्राम मिस्र में")
+- copy to FINAL VIDEOS\ as "Call of Abram - HINDI.mp4"
+- Run once, no loop. Report DONE 022.

@@ -15,6 +15,7 @@ import { Paul3Short, PAUL3_FRAMES } from "./videos/paul3/Paul3";
 import { Paul4Short, PAUL4_FRAMES } from "./videos/paul4/Paul4";
 import { Paul5Short, PAUL5_FRAMES } from "./videos/paul5/Paul5";
 import { BabelShort, BABEL_FRAMES } from "./videos/babel/Babel";
+import { AbramShort, ABRAM_FRAMES } from "./videos/abram/Abram";
 import { EsauShort, ESAU_FRAMES } from "./videos/esau/Esau";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -32,6 +33,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="Paul4Short" component={Paul4Short} durationInFrames={PAUL4_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Paul5Short" component={Paul5Short} durationInFrames={PAUL5_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BabelShort" component={BabelShort} durationInFrames={BABEL_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="AbramShort" component={AbramShort} durationInFrames={ABRAM_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="EsauShort" component={EsauShort} durationInFrames={ESAU_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="CastSheet" component={CastSheet} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>
