@@ -163,3 +163,12 @@ Bible-from-the-beginning series, after Babel (Genesis 11:27-12:8). New sets: Ur 
 - contact sheet -> reports/abram_sheet.jpg (check: caravan with camels and sheep ~1-4 s, three idols in Ur ~9-11 s, light beam on Abram in Haran ~24-35 s, yellow "75 साल!" ~52 s, altar fire in Canaan ~59-66 s, end card "अगली रील: अब्राम मिस्र में")
 - copy to FINAL VIDEOS\ as "Call of Abram - HINDI.mp4"
 - Run once, no loop. Report DONE 022.
+
+## 023 - WHY DID JESUS WAIT? LAZARUS (Hindi only, 1 render)
+Topic reel, series "कभी सोचा है?" day 3 (John 11). New set: the tomb (rock face, dark cave, round stone that rolls aside ~49-50 s). Bethany reuses the village, the sick room reuses the study, the Jordan reuses the river, the road reuses Perga.
+- LazarusShort (68.7 s, 2061 frames): render `out/lazarus_HI.mp4`
+- render flags as always: `--gl=angle --codec=h264 --crf=16 --muted --timeout=240000 --scale=1.3333333333333333` (--concurrency=4 is fine)
+- mux with audio/lazarus_HI.m4a -> exports/, AAC re-encode, volume check
+- contact sheet -> reports/lazarus_sheet.jpg (check: yellow "2 दिन" ~5 s and ~25 s, "4 दिन" over the tomb ~30 s, tear on Jesus ~43 s, stone rolls ~49 s, Lazarus in grave clothes walks out of the dark cave ~53-55 s, "देरी ≠ इनकार" ~57-62 s, end card)
+- copy to FINAL VIDEOS\ as "Why Did Jesus Wait - Lazarus - HINDI.mp4"
+- Run once, no loop. Report DONE 023.
