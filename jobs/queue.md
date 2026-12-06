@@ -178,3 +178,9 @@ The globe at ~9.5-11 s was cut off at the right edge; it is now moved fully into
 - Paul5Short (70.0 s, 2100 frames): render `out/paul5_HI.mp4`, same flags, mux with audio/paul5_HI.m4a, sheet -> reports/paul5_sheet.jpg (check the whole globe is visible ~10 s)
 - replace FINAL VIDEOS\ "Paul 5 - Athens - HINDI.mp4"
 - Only when the user says go. Run once, no loop. Report DONE 021b.
+
+## 022b - CALL OF ABRAM RE-RENDER (opening caravan fix, Hindi only)
+The opening caravan (~0-3.5 s) showed one camel cut at the edge and no sheep; it is now a tight group (family, camel behind, three sheep in front) that stays in frame. Same as 022 otherwise.
+- AbramShort (73.6 s, 2208 frames): render `out/abram_HI.mp4`, same flags, mux with audio/abram_HI.m4a, sheet -> reports/abram_sheet.jpg (check: camel and three sheep with the family ~0-3 s)
+- replace FINAL VIDEOS\ "Call of Abram - HINDI.mp4"
+- Only when the user says go. Run once, no loop. Report DONE 022b.

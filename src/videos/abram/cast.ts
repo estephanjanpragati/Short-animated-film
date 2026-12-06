@@ -299,8 +299,13 @@ export const stage = (id: number, t: number, cam: CamInfo): Stage => {
   const [ax, , az] = ABR;
   switch (id) {
     case 1: // hook: at seventy-five he left everything
-      caravan(-1.2 + mid, [[ABRAM, "smile"], [SARAI, "smile"], [LOT, "neutral"]], 1, 3);
+    { // a tight group for the narrow frame: the family, the camel walking behind them, three sheep in front
+      const x = 1.6 + mid;
+      ([[ABRAM, "smile"], [SARAI, "smile"], [LOT, "neutral"]] as [Outfit, Opts["expr"]][]).forEach(([o, e], k) => actor(10 + k, o, x - k * 0.85, (k % 2) * 0.35 - 0.1, { mode: "march", expr: e }, 0, 1));
+      beast(out, cam, "camel", point(x - 1.1, 0, -1.3), 1, t * 1.1, 1.15);
+      for (let k = 0; k < 3; k++) beast(out, cam, "sheep", point(x - 0.2 - k * 0.75, 0, 0.95 + (k % 2) * 0.25), 1, t * 1.6 + k * 0.29, 0.5);
       break;
+    }
     case 2: { // ...and he did not even know where he was going
       actor(0, ABRAM, 0.4, 0, { expr: at(1, 16) ? "nervous" : "dazed", look: Math.sin(t * 1.6) * 0.6 });
       const o = (t - L(1, 14)) * 4;
