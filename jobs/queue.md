@@ -145,3 +145,12 @@ New sets: the Philippi inner jail (stocks, cell door that swings open, falling c
 - contact sheet -> reports/paul4_sheet.jpg (check: music notes while they sing ~32-36 s, the cell door swings open ~38-39 s, chains drop ~39-40 s, end card "अगली रील: एथेंस")
 - copy to FINAL VIDEOS\ as "Paul 4 - Philippi - HINDI.mp4"
 - Run once, no loop. Report DONE 020.
+
+## 021 - PAUL PART 5: ATHENS (Hindi only, 1 render)
+New sets: the Athens agora (temple, stoa, idols on pedestals, the altar "ΑΓΝΩΣΤΩ ΘΕΩ") and the Areopagus hill with the stone benches. Thessalonica mob and Berea scrolls reuse the older sets.
+- Paul5Short (70.0 s, 2100 frames): render `out/paul5_HI.mp4`
+- render flags as always: `--gl=angle --codec=h264 --crf=16 --muted --timeout=240000 --scale=1.3333333333333333` (--concurrency=4 is fine)
+- mux with audio/paul5_HI.m4a -> exports/, AAC re-encode, volume check
+- contact sheet -> reports/paul5_sheet.jpg (check: yellow banner "अनजाने ईश्वर के लिए" over the altar ~2-4 s and ~36-38 s, globe flips ~10 s, Paul speaking on the hill ~31-56 s, end card "अगली रील: इफिसुस")
+- copy to FINAL VIDEOS\ as "Paul 5 - Athens - HINDI.mp4"
+- Run once, no loop. Report DONE 021.
