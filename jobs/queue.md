@@ -164,7 +164,7 @@ Bible-from-the-beginning series, after Babel (Genesis 11:27-12:8). New sets: Ur 
 - copy to FINAL VIDEOS\ as "Call of Abram - HINDI.mp4"
 - Run once, no loop. Report DONE 022.
 
-## 023 - WHY DID JESUS WAIT? LAZARUS (Hindi only, 1 render)
+## 023 - WHY DID JESUS WAIT? LAZARUS (Hindi only, 1 render) - NEXT, for today's 6 PM IST post (Wed 9 Dec)
 Topic reel, series "कभी सोचा है?" day 3 (John 11). New set: the tomb (rock face, dark cave, round stone that rolls aside ~49-50 s). Bethany reuses the village, the sick room reuses the study, the Jordan reuses the river, the road reuses Perga.
 - LazarusShort (68.7 s, 2061 frames): render `out/lazarus_HI.mp4`
 - render flags as always: `--gl=angle --codec=h264 --crf=16 --muted --timeout=240000 --scale=1.3333333333333333` (--concurrency=4 is fine)
@@ -179,7 +179,8 @@ The globe at ~9.5-11 s was cut off at the right edge; it is now moved fully into
 - replace FINAL VIDEOS\ "Paul 5 - Athens - HINDI.mp4"
 - Only when the user says go. Run once, no loop. Report DONE 021b.
 
-## 022b - CALL OF ABRAM RE-RENDER (opening caravan fix, Hindi only)
+## 022b - CALL OF ABRAM RE-RENDER (opening caravan fix, Hindi only) - CANCELLED
+CANCELLED: Abram was already posted on 8 Dec from the 022 render. Do not run 022b.
 The opening caravan (~0-3.5 s) showed one camel cut at the edge and no sheep; it is now a tight group (family, camel behind, three sheep in front) that stays in frame. Same as 022 otherwise.
 - AbramShort (73.6 s, 2208 frames): render `out/abram_HI.mp4`, same flags, mux with audio/abram_HI.m4a, sheet -> reports/abram_sheet.jpg (check: camel and three sheep with the family ~0-3 s)
 - replace FINAL VIDEOS\ "Call of Abram - HINDI.mp4"
