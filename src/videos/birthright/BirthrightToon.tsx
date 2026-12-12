@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { TOTAL } from "./story";
 import { Overlays, useFonts } from "./Birthright";
-import { SEGS, PAD, XFADE } from "./toon";
+import { SEGS, PAD, XFADE, srcLen } from "./toon";
 
 // Reel 1, the regular way: our own animated scenes (clean renders of the Esau, Cain, Abraham, Abram and Bridge comps)
 // cut to the Reel 1 narration, under the same Hindi captions, verse pills, lesson card and end card.
@@ -11,12 +11,11 @@ export const BIRTHRIGHT_TOON_FRAMES = TOTAL;
 const Seg: React.FC<{ k: number }> = ({ k }) => {
   const f = useCurrentFrame(); // local to the sequence: 0 = PAD frames before the cut
   const s = SEGS[k];
-  const len = s.b - s.a + 2 * PAD;
   const a = k === 0 ? 1 : interpolate(f, [PAD - XFADE / 2, PAD + XFADE / 2], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ opacity: a }}>
-      <OffthreadVideo src={staticFile(`bt/${s.file}.mp4`)} muted style={{ width: 1080, height: 1920, objectFit: "cover" }}
-        endAt={len} />
+      <OffthreadVideo src={staticFile(`bt/${s.file}.mp4`)} muted playbackRate={s.rate ?? 1} endAt={srcLen(s)}
+        style={{ width: 1080, height: 1920, objectFit: "cover" }} />
     </AbsoluteFill>
   );
 };
