@@ -22,6 +22,6 @@ export const SEGS: Seg[] = [
   { file: "t10", a: 1250, b: 1369, comp: "CainShort", src: 812, holdIn: 4, note: "man looks at the outside, God at the heart" },
   { file: "t11", a: 1369, b: 1539, comp: "CainShort", src: 1112, holdIn: 4, note: "lesson: first or last at home" },
   { file: "t12", a: 1539, b: 1778, comp: "AbrahamShort", src: 1104, note: "children grow by asking why: Isaac asks his father on the walk (Bridge park needs PC-only models)" },
-  { file: "t13", a: 1778, b: 1872, comp: "CainShort", src: 82, note: "your turn: older or younger? (the two brothers at their altars)" },
+  { file: "t13", a: 1778, b: 1872, comp: "CainShort", src: 82, rate: 0.74, note: "your turn: older or younger? (the two brothers, then Cain at his altar). The file was rendered at rate 1 (102 f); Cain fades through white into the next shot from its frame 76, so it plays at 0.74 to stay on frames 0-74" },
   { file: "t14", a: 1872, b: 2060, comp: "EsauShort", src: 162, holdIn: 4, note: "next reel: when each parent has a favourite (Isaac and Rebekah)" },
 ];
