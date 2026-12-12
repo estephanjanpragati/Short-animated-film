@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Freeze, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { TOTAL } from "./story";
 import { Overlays, useFonts } from "./Birthright";
 import { SEGS, PAD, XFADE, srcLen } from "./toon";
@@ -12,10 +12,12 @@ const Seg: React.FC<{ k: number }> = ({ k }) => {
   const f = useCurrentFrame(); // local to the sequence: 0 = PAD frames before the cut
   const s = SEGS[k];
   const a = k === 0 ? 1 : interpolate(f, [PAD - XFADE / 2, PAD + XFADE / 2], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const rate = s.rate ?? 1, n = srcLen(s);
+  const first = Math.ceil((s.holdIn ?? 0) / rate), last = Math.floor((n - 1 - (s.holdOut ?? 0)) / rate);
+  const video = <OffthreadVideo src={staticFile(`bt/${s.file}.mp4`)} muted playbackRate={rate} style={{ width: 1080, height: 1920, objectFit: "cover" }} />;
   return (
     <AbsoluteFill style={{ opacity: a }}>
-      <OffthreadVideo src={staticFile(`bt/${s.file}.mp4`)} muted playbackRate={s.rate ?? 1} endAt={srcLen(s)}
-        style={{ width: 1080, height: 1920, objectFit: "cover" }} />
+      {f < first ? <Freeze frame={first}>{video}</Freeze> : f > last ? <Freeze frame={last}>{video}</Freeze> : video}
     </AbsoluteFill>
   );
 };
