@@ -16,7 +16,7 @@ const FACES: [string, string, string][] = [
   ["fonts/noto-sans-devanagari-latin-700-normal.woff2", "700", "U+0000-00FF,U+2000-206F"],
 ];
 let fontsReady: Promise<unknown> | null = null;
-const useFonts = () => {
+export const useFonts = () => {
   const [handle] = useState(() => delayRender("fonts"));
   useState(() => {
     fontsReady ??= Promise.all(FACES.map(([src, weight, unicodeRange]) => {
@@ -88,7 +88,7 @@ const Captions: React.FC<{ from: number; until: number }> = ({ from, until }) =>
   );
 };
 
-const Overlays: React.FC = () => {
+export const Overlays: React.FC = () => {
   const f = useCurrentFrame();
   const capFrom = wf(18, 0.2);
   const hook = pop(f, -10, capFrom + 4);

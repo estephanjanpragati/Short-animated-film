@@ -7,3 +7,5 @@ __pycache__/
 
 # real-video clips (Kling outputs) live on the flow-src branch, not main
 public/brreal/
+# toon segment renders for BirthrightToonShort (rebuild: scratchpad bt_render.mts / src/videos/birthright/toon.ts)
+public/bt/

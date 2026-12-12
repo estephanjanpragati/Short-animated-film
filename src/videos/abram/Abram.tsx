@@ -169,7 +169,8 @@ export const AbramShort: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#cfe3f2" }}>
       {layersAt(f).map((l, i) => <ShotView key={i ? "over" : "base"} id={l.id} alpha={l.alpha} />)}
-      <Overlays />
+      {/* inputProps { clean: true }: picture only, no text (for cutting these scenes into other reels) */}
+      {!(getInputProps() as { clean?: boolean }).clean && <Overlays />}
     </AbsoluteFill>
   );
 };
