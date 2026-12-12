@@ -152,7 +152,8 @@ export const AbrahamShort: React.FC = () => {
     <AbsoluteFill style={{ background: "#cfe3f2" }}>
       {layersAt(f).map((l, i) => <ShotView key={i ? "over" : "base"} id={l.id} alpha={l.alpha} />)}
       {flash > 0 && <AbsoluteFill style={{ background: "#ffffff", opacity: flash }} />}
-      <Overlays />
+      {/* inputProps { clean: true }: picture only, no text (source for the photoreal video pass) */}
+      {!(getInputProps() as { clean?: boolean }).clean && <Overlays />}
     </AbsoluteFill>
   );
 };

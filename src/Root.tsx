@@ -19,6 +19,7 @@ import { AbramShort, ABRAM_FRAMES } from "./videos/abram/Abram";
 import { LazarusShort, LAZARUS_FRAMES } from "./videos/lazarus/Lazarus";
 import { EsauShort, ESAU_FRAMES } from "./videos/esau/Esau";
 import { BirthrightShort, BIRTHRIGHT_FRAMES } from "./videos/birthright/Birthright";
+import { BirthrightRealShort, BIRTHRIGHT_REAL_FRAMES } from "./videos/brreal/BirthrightReal";
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="BridgeShort" component={BridgeShort} durationInFrames={BRIDGE_FRAMES} fps={30} width={1080} height={1920} />
@@ -39,6 +40,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="LazarusShort" component={LazarusShort} durationInFrames={LAZARUS_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="EsauShort" component={EsauShort} durationInFrames={ESAU_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BirthrightShort" component={BirthrightShort} durationInFrames={BIRTHRIGHT_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="BirthrightRealShort" component={BirthrightRealShort} durationInFrames={BIRTHRIGHT_REAL_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="CastSheet" component={CastSheet} durationInFrames={1} fps={30} width={1080} height={1920} />
   </>
 );

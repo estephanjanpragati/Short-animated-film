@@ -1,0 +1,9 @@
+{
+ "integrated_lufs": -14.11,
+ "true_peak_dbtp": -1.18,
+ "lra": 1.94,
+ "voice_lufs_in_mix": -14.26,
+ "music_lu_vs_voice": -11.32,
+ "sfx_events_lu_vs_voice": -12.97,
+ "seconds": 35.467
+}
