@@ -88,7 +88,8 @@ const Captions: React.FC<{ from: number; until: number }> = ({ from, until }) =>
   );
 };
 
-export const Overlays: React.FC = () => {
+/** top: the toon cut puts the hook and the lesson card up in the sky, clear of the characters (photos keep them low) */
+export const Overlays: React.FC<{ top?: boolean }> = ({ top = false }) => {
   const f = useCurrentFrame();
   const capFrom = wf(18, 0.2);
   const hook = pop(f, -10, capFrom + 4);
@@ -99,7 +100,7 @@ export const Overlays: React.FC = () => {
   return (
     <>
       {hook > 0.01 && (
-        <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: 1130, opacity: hook }}>
+        <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: top ? 150 : 1130, opacity: hook }}>
           <Pill size={38} style={{ marginBottom: 26 }}>{TXT.badge}</Pill>
           <Big size={92} style={{ width: 1000, transform: `scale(${0.9 + 0.1 * hook})` }}>{TXT.q}</Big>
           <Big size={64} color="#ffffff" style={{ marginTop: 14, opacity: q2 }}>{TXT.q2}</Big>
@@ -107,7 +108,7 @@ export const Overlays: React.FC = () => {
       {VERSES.map(([v, a, b], i) => { const o = pop(f, wf(a), wf(b, 0.2)); return o > 0.01 ? (
         <AbsoluteFill key={i} style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: 190, opacity: o }}><Pill size={44}>{v}</Pill></AbsoluteFill>) : null; })}
       {lesson > 0.01 && (
-        <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: 1010, opacity: lesson }}>
+        <AbsoluteFill style={{ justifyContent: "flex-start", alignItems: "center", paddingTop: top ? 200 : 1010, opacity: lesson }}>
           <div style={{ background: "rgba(16,12,8,0.55)", borderRadius: 36, padding: "18px 40px", transform: `scale(${0.85 + 0.15 * lesson})` }}>
             <Big size={70} color="#ffffff">{TXT.lesson1}</Big>
             <Big size={92}>{TXT.lesson2}</Big>

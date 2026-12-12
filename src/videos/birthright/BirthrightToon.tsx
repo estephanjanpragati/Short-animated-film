@@ -33,7 +33,7 @@ export const BirthrightToonShort: React.FC = () => {
       ))}
       {/* a soft lower-third shade so the captions read on the bright toon colours */}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0) 14%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.42) 82%, rgba(0,0,0,0.3) 100%)" }} />
-      <Overlays />
+      <Overlays top />
     </AbsoluteFill>
   );
 };
