@@ -22,6 +22,8 @@ import { BlessingShort, BLESSING_FRAMES } from "./videos/blessing/Blessing";
 import { BlessingFinal, BLESSING_FINAL_FRAMES } from "./videos/blessing/Final";
 import { FavoritesShort, FAVORITES_FRAMES } from "./videos/favorites/Favorites";
 import { FavoritesFinal, FAVORITES_FINAL_FRAMES } from "./videos/favorites/Final";
+import { JusticeShort, JUSTICE_FRAMES } from "./videos/justice/Justice";
+import { JusticeFinal, JUSTICE_FINAL_FRAMES } from "./videos/justice/Final";
 import { BirthrightShort, BIRTHRIGHT_FRAMES } from "./videos/birthright/Birthright";
 import { BirthrightRealShort, BIRTHRIGHT_REAL_FRAMES } from "./videos/brreal/BirthrightReal";
 import { BirthrightToonShort, BIRTHRIGHT_TOON_FRAMES } from "./videos/birthright/BirthrightToon";
@@ -48,6 +50,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BlessingFinal" component={BlessingFinal} durationInFrames={BLESSING_FINAL_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="FavoritesShort" component={FavoritesShort} durationInFrames={FAVORITES_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="FavoritesFinal" component={FavoritesFinal} durationInFrames={FAVORITES_FINAL_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="JusticeShort" component={JusticeShort} durationInFrames={JUSTICE_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="JusticeFinal" component={JusticeFinal} durationInFrames={JUSTICE_FINAL_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BirthrightShort" component={BirthrightShort} durationInFrames={BIRTHRIGHT_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BirthrightToonShort" component={BirthrightToonShort} durationInFrames={BIRTHRIGHT_TOON_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BirthrightRealShort" component={BirthrightRealShort} durationInFrames={BIRTHRIGHT_REAL_FRAMES} fps={30} width={1080} height={1920} />
