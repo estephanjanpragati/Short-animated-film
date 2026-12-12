@@ -12,7 +12,7 @@ export const srcLen = (s: Seg) => Math.round((s.b - s.a + 2 * PAD) * (s.rate ?? 
 export const SEGS: Seg[] = [
   { file: "t01", a: 0, b: 199, comp: "EsauShort", src: 716, note: "hook: hungry Esau comes in, begs Jacob at the pot" },
   { file: "t02", a: 199, b: 349, comp: "EsauShort", src: 1075, note: "the custom: the firstborn's double portion and blessing" },
-  { file: "t03", a: 349, b: 445, comp: "AbramShort", src: 952, holdIn: 4, note: "God's choice: God blesses Abram in Haran" },
+  { file: "t03", a: 349, b: 445, comp: "AbramShort", src: 952, holdIn: 4, holdOut: 7, note: "(Abram cuts to a close-up 7 frames before the end) God's choice: God blesses Abram in Haran" },
   { file: "t04", a: 445, b: 500, comp: "CainShort", src: 20, note: "Cain older, Abel younger, at their altars" },
   { file: "t05", a: 500, b: 667, comp: "CainShort", src: 392, holdOut: 4, note: "Abel's lamb; the fire; accepted" },
   { file: "t06", a: 667, b: 832, comp: "AbrahamShort", src: 285, holdOut: 4, note: "old Abraham laughs, little Isaac runs in" },
