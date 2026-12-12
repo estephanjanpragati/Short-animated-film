@@ -9,3 +9,9 @@ __pycache__/
 public/brreal/
 # toon segment renders for BirthrightToonShort (rebuild: scratchpad bt_render.mts / src/videos/birthright/toon.ts)
 public/bt/
+public/study/
+
+# per-reel working audio (rebuild from take + pipeline/audio scripts)
+pipeline/reels/*/audio/
+pipeline/reels/*/voice_hi/*.wav
+pipeline/reels/*/take/*.mp3
