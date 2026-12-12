@@ -4,7 +4,7 @@ import { TOTAL } from "./story";
 import { Overlays, useFonts } from "./Birthright";
 import { SEGS, PAD, XFADE, srcLen } from "./toon";
 
-// Reel 1, the regular way: our own animated scenes (clean renders of the Esau, Cain, Abraham, Abram and Bridge comps)
+// Reel 1, the regular way: our own animated scenes (clean renders of the Esau, Cain, Abraham and Abram comps)
 // cut to the Reel 1 narration, under the same Hindi captions, verse pills, lesson card and end card.
 export const BIRTHRIGHT_TOON_FRAMES = TOTAL;
 

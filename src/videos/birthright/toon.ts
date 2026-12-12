@@ -21,7 +21,7 @@ export const SEGS: Seg[] = [
   { file: "t09", a: 1149, b: 1250, comp: "AbramShort", src: 1665, note: "Lord over all, fully just: the LORD appears" },
   { file: "t10", a: 1250, b: 1369, comp: "CainShort", src: 812, holdIn: 4, note: "man looks at the outside, God at the heart" },
   { file: "t11", a: 1369, b: 1539, comp: "CainShort", src: 1112, holdIn: 4, note: "lesson: first or last at home" },
-  { file: "t12", a: 1539, b: 1778, comp: "BridgeShort", src: 1413, rate: 0.845, holdIn: 2, note: "children grow by asking why: the park swing (gently slowed)" },
+  { file: "t12", a: 1539, b: 1778, comp: "AbrahamShort", src: 1104, note: "children grow by asking why: Isaac asks his father on the walk (Bridge park needs PC-only models)" },
   { file: "t13", a: 1778, b: 1872, comp: "CainShort", src: 82, note: "your turn: older or younger? (the two brothers at their altars)" },
   { file: "t14", a: 1872, b: 2060, comp: "EsauShort", src: 162, holdIn: 4, note: "next reel: when each parent has a favourite (Isaac and Rebekah)" },
 ];
