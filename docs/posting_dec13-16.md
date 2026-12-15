@@ -82,3 +82,10 @@ YT title: स्वर्ग में आपकी ज़िंदगी की
 
 #kabhisochahai #biblekahani #yeshu #cross #salvation #hindibible #christianreels #biblestoriesinhindi #faith
 ```
+
+## Posting log
+- Reel 1: posted 13 Dec, 12:37 UTC. IG https://www.instagram.com/reel/Dg45N6DyAe6/ · YT XDgPFnL3fnw
+- Reel 2: the scheduled run on 14 Dec failed (no connector). Posted manually 15 Dec, 12:47 UTC. IG https://www.instagram.com/reel/Dg-D1jNT9To/ · YT twSDluwi_aQ
+- Reel 3: the 15 Dec scheduled run also failed. Still to post; the schedule is one day behind.
+- Reel 5 upload copy (crf 21, 13.9 MB), Drive parts in order: 1i1U2e78FVBuyAJJV5AlmX7GwrO3UWZ9V, 1gJdoE85lUT9I3qAzBI2mjQbLTKR7Ls7a, 1TslJe7WFjJGXS__dtuO1PwrpcHhZgrlj
+- Composio s3keys expire within about a day. Rebuild from the Drive parts at posting time.
