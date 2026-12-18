@@ -88,6 +88,7 @@ YT title: स्वर्ग में आपकी ज़िंदगी की
 - Reel 2: the scheduled run on 14 Dec failed (no connector). Posted manually 15 Dec, 12:47 UTC. IG https://www.instagram.com/reel/Dg-D1jNT9To/ · YT twSDluwi_aQ
 - Reel 3: the 15 Dec scheduled run also failed. Posted manually 16 Dec, 13:48 UTC. IG https://www.instagram.com/reel/DhAvrCMOSzc/ · YT 64geeK5p1eg
 - Reel 4: posted manually 17 Dec, 13:49 UTC. IG https://www.instagram.com/reel/DhDSEYso21m/ · YT RxHmN-WtSDI
+- Reel 5: posted manually 18 Dec, 13:44 UTC. IG https://www.instagram.com/reel/DhF41cDhrgr/ · YT BQ4oX42iiKg
 - All scheduled posting tasks are now deleted or used up. Plan: post manually at 6 PM IST when the owner says "Post": Reel 3 on 16 Dec, Reel 4 on 17 Dec, Reel 5 on 18 Dec.
 - Reel 5 upload copy (crf 21, 13.9 MB), Drive parts in order: 1i1U2e78FVBuyAJJV5AlmX7GwrO3UWZ9V, 1gJdoE85lUT9I3qAzBI2mjQbLTKR7Ls7a, 1TslJe7WFjJGXS__dtuO1PwrpcHhZgrlj
 - Composio s3keys expire within about a day. Rebuild from the Drive parts at posting time.
