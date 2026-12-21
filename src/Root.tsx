@@ -26,6 +26,8 @@ import { JusticeShort, JUSTICE_FRAMES } from "./videos/justice/Justice";
 import { JusticeFinal, JUSTICE_FINAL_FRAMES } from "./videos/justice/Final";
 import { DiaryShort, DIARY_FRAMES } from "./videos/diary/Diary";
 import { DiaryFinal, DIARY_FINAL_FRAMES } from "./videos/diary/Final";
+import { GiftShort, GIFT_FRAMES } from "./videos/gift/Gift";
+import { GiftFinal, GIFT_FINAL_FRAMES } from "./videos/gift/Final";
 import { BirthrightShort, BIRTHRIGHT_FRAMES } from "./videos/birthright/Birthright";
 import { BirthrightRealShort, BIRTHRIGHT_REAL_FRAMES } from "./videos/brreal/BirthrightReal";
 import { BirthrightToonShort, BIRTHRIGHT_TOON_FRAMES } from "./videos/birthright/BirthrightToon";
@@ -56,6 +58,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="JusticeFinal" component={JusticeFinal} durationInFrames={JUSTICE_FINAL_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="DiaryShort" component={DiaryShort} durationInFrames={DIARY_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="DiaryFinal" component={DiaryFinal} durationInFrames={DIARY_FINAL_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="GiftShort" component={GiftShort} durationInFrames={GIFT_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="GiftFinal" component={GiftFinal} durationInFrames={GIFT_FINAL_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BirthrightShort" component={BirthrightShort} durationInFrames={BIRTHRIGHT_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BirthrightToonShort" component={BirthrightToonShort} durationInFrames={BIRTHRIGHT_TOON_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BirthrightRealShort" component={BirthrightRealShort} durationInFrames={BIRTHRIGHT_REAL_FRAMES} fps={30} width={1080} height={1920} />

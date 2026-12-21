@@ -83,6 +83,31 @@ YT title: स्वर्ग में आपकी ज़िंदगी की
 #kabhisochahai #biblekahani #yeshu #cross #salvation #hindibible #christianreels #biblestoriesinhindi #faith
 ```
 
+## Mon 21 Dec · Reel 6 (r6) · Christmas special
+YT title: सबसे सुंदर तोहफ़ा… जो किसी ने खोला ही नहीं 🎁 #shorts #christmas #bible
+
+```
+🎄 क्रिसमस स्पेशल
+
+एक सुंदर-सा तोहफ़ा। हम उसे दूर से देखकर कहते हैं "वाह, कितना सुंदर है!"… पर खोलते नहीं। तो क्या अंदर की चीज़ मिली? नहीं।
+
+"परमेश्वर का वरदान, हमारे प्रभु मसीह यीशु में अनन्त जीवन है" (रोमियों 6:23)। ये कमाया नहीं जाता, ये तोहफ़ा है, अनुग्रह से (इफिसियों 2:8)।
+
+तोहफ़े के साथ तीन काम:
+1️⃣ लो: यीशु को अपने दिल में ग्रहण करो (यूहन्ना 1:12)
+2️⃣ खोलो: अपने पाप मान लो और उसका अनुग्रह स्वीकार करो (1 यूहन्ना 1:9)
+3️⃣ इस्तेमाल करो: हर दिन उस उद्धार में जियो
+
+क्रिसमस की सारी चमक-दमक के बीच याद रखिए: यीशु अकेला है जो मरने के लिए पैदा हुआ। वो आया, ताकि आप अनन्त जीवन पाएँ और परमेश्वर को सच में जानें (यूहन्ना 17:3)। ✝️
+
+इस क्रिसमस, तोहफ़ा सिर्फ़ देखिए मत… खोलिए! मेरी क्रिसमस 🎄
+
+💬 कमेंट में लिखिए: "मैंने तोहफ़ा खोला" 🎁
+रोज़ नई रील के लिए फ़ॉलो करें।
+
+#merrychristmas #christmas #yeshu #jesus #christmasreels #hindibible #christianreels #biblestoriesinhindi #faith
+```
+
 ## Posting log
 - Reel 1: posted 13 Dec, 12:37 UTC. IG https://www.instagram.com/reel/Dg45N6DyAe6/ · YT XDgPFnL3fnw
 - Reel 2: the scheduled run on 14 Dec failed (no connector). Posted manually 15 Dec, 12:47 UTC. IG https://www.instagram.com/reel/Dg-D1jNT9To/ · YT twSDluwi_aQ
